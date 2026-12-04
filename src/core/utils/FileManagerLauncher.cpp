@@ -494,9 +494,12 @@ bool tryLaunchViaDesktopMediumIl(const std::wstring& exePath, const std::wstring
                                         vShow.vt = VT_I4;
                                         vShow.lVal = SW_SHOWNORMAL;
 
+#pragma push_macro("ShellExecute")
+#undef ShellExecute
                                         if (bFile && SUCCEEDED(shellDisp->ShellExecute(bFile, vArgs, vDir, vVerb, vShow))) {
                                             launched = true;
                                         }
+#pragma pop_macro("ShellExecute")
                                         if (bFile) SysFreeString(bFile);
                                         VariantClear(&vArgs);
                                         VariantClear(&vDir);
