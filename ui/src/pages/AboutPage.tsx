@@ -3,6 +3,8 @@ import { SettingGroup, Button, CodeBadge } from '../components/UIKit';
 import { useTranslation } from 'react-i18next';
 import {
   ExternalLink,
+  Globe,
+  ThumbsUp,
   Layers,
   RefreshCw,
   User,
@@ -533,6 +535,42 @@ export const AboutPage: FC<AboutPageProps> = ({ onNavigate, onOpenChangelog }) =
               title={t('about.licenseTip', 'View GNU GPL v3.0 license details')}
             >
               <strong className="about-meta-val">GPL-3.0 License</strong>
+              <ExternalLink size={11} className="about-meta-ext" />
+            </a>
+          </div>
+          <div className="about-meta-item">
+            <Globe size={13} className="about-meta-icon" />
+            <span className="about-meta-label">{t('about.customBlog' as never, 'Blog')}:</span>
+            <a
+              href="https://mohamed-elsayed-m.blogspot.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="about-meta-link"
+              onClick={(e) => {
+                e.preventDefault();
+                void openExternalUrl('https://mohamed-elsayed-m.blogspot.com');
+              }}
+              title={t('about.customBlogTip' as never, 'Visit Mohamed Elsayed blog')}
+            >
+              <strong className="about-meta-val">محمد السيد</strong>
+              <ExternalLink size={11} className="about-meta-ext" />
+            </a>
+          </div>
+          <div className="about-meta-item">
+            <ThumbsUp size={13} className="about-meta-icon" />
+            <span className="about-meta-label">{t('about.customFacebook' as never, 'Facebook')}:</span>
+            <a
+              href="https://facebook.com/meido0"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="about-meta-link"
+              onClick={(e) => {
+                e.preventDefault();
+                void openExternalUrl('https://facebook.com/meido0');
+              }}
+              title={t('about.customFacebookTip' as never, 'Visit Mohamed Elsayed on Facebook')}
+            >
+              <strong className="about-meta-val">Mohamed Elsayed</strong>
               <ExternalLink size={11} className="about-meta-ext" />
             </a>
           </div>
