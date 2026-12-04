@@ -9,12 +9,12 @@
 #include "core/utils/WinUtils.h"
 
 #include <windows.h>
-#include <exdisp.h>
-#include <servprov.h>
-#include <shldisp.h>
-#include <shellapi.h>
 #include <shlobj.h>
 #include <shobjidl.h>
+#include <shldisp.h>
+#include <exdisp.h>
+#include <servprov.h>
+#include <shellapi.h>
 #include <wrl/client.h>
 
 #include <algorithm>

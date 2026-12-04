@@ -6,8 +6,8 @@
 #include "core/logger/Logger.h"
 #include "core/utils/WinUtils.h"
 
-#include <exdisp.h>
 #include <shlobj.h>
+#include <exdisp.h>
 #include <shlwapi.h>
 #include <wrl/client.h>
 
