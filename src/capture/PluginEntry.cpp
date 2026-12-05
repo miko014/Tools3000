@@ -50,6 +50,7 @@
 #include <iterator>
 #include <shobjidl.h>
 #include <windows.h>
+#include <dwmapi.h>
 
 namespace tools3000::capture {
 

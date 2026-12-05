@@ -6,6 +6,7 @@
 #include <gmock/gmock.h>
 #include <windows.h>
 #include <shellapi.h>
+#include <dwmapi.h>
 
 #include "ui/ToastStyle.h"
 #include "ui/PasteQueueOverlay.h"
