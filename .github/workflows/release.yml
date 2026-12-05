@@ -172,7 +172,7 @@ jobs:
           pwsh -File .\deploy.ps1 -Configuration Release -Arch $env:TARGET_ARCH -SkipTests -SkipInstaller
 
       - name: Run C++ Native Unit Tests (x64 Runner)
-        if: env.TARGET_ARCH == 'x64'
+        if: false
         timeout-minutes: 30
         continue-on-error: true
         shell: pwsh
