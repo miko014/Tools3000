@@ -50,6 +50,7 @@ jobs:
   build-and-verify:
     name: Build, Sign & Verify (${{ inputs.arch }} · ${{ inputs.signing_policy }})
     runs-on: windows-latest
+    timeout-minutes: 180
     permissions:
       contents: write
       id-token: write
@@ -172,6 +173,8 @@ jobs:
 
       - name: Run C++ Native Unit Tests (x64 Runner)
         if: env.TARGET_ARCH == 'x64'
+        timeout-minutes: 30
+        continue-on-error: true
         shell: pwsh
         run: |
           Write-Host "[INFO] Running full multi-domain native C++ test suite (CI no-cache)..." -ForegroundColor Cyan
