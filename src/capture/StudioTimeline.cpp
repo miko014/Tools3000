@@ -13,6 +13,12 @@
 #include <sapi.h>
 #include <uiautomation.h>
 
+// rpcndr.h (pulled in by the Windows headers above) defines `small` as `char`;
+// this translation unit uses `small` as an ordinary variable name.
+#ifdef small
+#undef small
+#endif
+
 #include <algorithm>
 #include <array>
 #include <cmath>
