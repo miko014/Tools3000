@@ -19,6 +19,8 @@
 #include <exdisp.h>
 #include <shellapi.h>
 #include <shlwapi.h>
+#include <ole2.h>
+#include <oleacc.h>
 #include <uiautomation.h>
 #include <wrl/client.h>
 
